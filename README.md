@@ -1,83 +1,60 @@
 
-# Fullstack Development
+# Fullstack Development Environment
 
 ## Overview
 
-This repository contains learning materials, code examples, and practice exercises related to full-stack web development. It covers frontend development, backend programming, database management, and modern web development technologies.
+This repository provides an overview of the software technologies and development tools installed for full-stack web development. It includes frontend frameworks, backend technologies, and database management systems used in modern web application development.
 
-## Technologies
+## Installed Technologies
 
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-- React.js
+### Frontend Development
 
-### Backend
-- Node.js
-- Express.js
+- **React.js** – JavaScript library for building interactive user interfaces.
+- **Angular** – TypeScript-based framework for developing dynamic web applications.
 
-### Database
-- MongoDB
+### Backend Development
 
-### Development Tools
+- **Node.js** – JavaScript runtime environment for server-side development.
+- **Express.js** – Web application framework for Node.js used to develop backend services and REST APIs.
+
+### Database Management
+
+- **MongoDB** – NoSQL database management system used for storing and managing application data.
+
+## Development Tools
+
 - Visual Studio Code
 - Git
 - GitHub
-- npm
+- npm (Node Package Manager)
 
-## Topics Covered
+## Technology Overview
 
-- HTML structure and CSS styling
-- JavaScript fundamentals and ES6 features
-- React components, props, and state
-- React Hooks
-- Node.js fundamentals
-- Express.js and REST API development
-- MongoDB and CRUD operations
-- Asynchronous programming
-- Frontend and backend integration
-- Version control using Git
+| Technology | Category | Purpose |
+|---|---|---|
+| React.js | Frontend | User Interface Development |
+| Angular | Frontend | Web Application Development |
+| Node.js | Backend | Server-side JavaScript Runtime |
+| Express.js | Backend | Server and API Development |
+| MongoDB | Database | Data Storage and Management |
 
-## Repository Structure
+## Environment
 
-```text
-Fullstack-Development/
-│
-├── HTML/
-├── CSS/
-├── JavaScript/
-├── React/
-├── NodeJS/
-├── ExpressJS/
-├── MongoDB/
-│
-└── README.md
-```
+- **Operating System:** Windows
+- **Runtime Environment:** Node.js
+- **Package Manager:** npm
+- **Code Editor:** Visual Studio Code
+- **Version Control:** Git and GitHub
 
-## Development Environment
+## Purpose
 
-- Visual Studio Code
-- Node.js
-- npm
-- MongoDB
-- Git
+The purpose of this repository is to maintain an overview of the installed development environment and the technologies available for frontend development, backend development, and database management.
 
-## Getting Started
+## Official Documentation
 
-1. Install the required development tools.
-2. Clone this repository.
-3. Navigate through the respective technology folders.
-4. Explore the code examples and practice exercises.
+- React.js: https://react.dev/
+- Angular: https://angular.dev/
+- Node.js: https://nodejs.org/
+- Express.js: https://expressjs.com/
+- MongoDB: https://www.mongodb.com/
 
-## Objectives
-
-- Understand frontend and backend development.
-- Gain practical experience with JavaScript technologies.
-- Learn database integration and management.
-- Understand full-stack application development.
-- Improve programming and problem-solving skills.
-
-## License
-
-This repository is intended for learning and educational purposes.
