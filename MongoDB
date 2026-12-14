@@ -1,0 +1,35 @@
+
+# MongoDB
+
+## Overview
+
+MongoDB is a NoSQL document-oriented database management system that stores data in flexible, JSON-like documents. It provides efficient data storage, retrieval, and management.
+
+## Installation Details
+
+- Software: MongoDB Community Server
+- Database Type: NoSQL
+- GUI Tool: MongoDB Compass
+- Installation Type: Local Installation
+- Environment: Windows
+
+## Components
+
+- MongoDB Server
+- MongoDB Shell (mongosh)
+- MongoDB Compass
+
+## Verification
+
+```bash
+mongod --version
+mongosh --version
+```
+
+## Official Website
+
+https://www.mongodb.com/
+
+## Purpose
+
+Used for storing, managing, querying, and retrieving application data.
