@@ -1,0 +1,36 @@
+
+# Angular
+
+## Overview
+
+Angular is a TypeScript-based web application framework used for developing dynamic and scalable frontend applications. It provides a component-based architecture and tools for building modern web interfaces.
+
+## Installation Details
+
+- Software: Angular
+- CLI: Angular CLI
+- Programming Language: TypeScript
+- Package Manager: npm
+- Installation Type: Global CLI Installation
+- Environment: Windows
+
+## Components
+
+- Angular Framework
+- Angular CLI
+- TypeScript
+- RxJS
+
+## Verification
+
+```bash
+ng version
+```
+
+## Official Website
+
+https://angular.dev/
+
+## Purpose
+
+Used for developing, managing, and maintaining modern frontend web applications.
